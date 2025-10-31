@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/gesture_text"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FFDDDD"
+            android:padding="8dp"
+            android:text="Recently gestures:"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#DDFFDD"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/down_x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Down X:" />
+
+            <TextView
+                android:id="@+id/down_y"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Down Y:" />
+
+            <TextView
+                android:id="@+id/move_x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Move X:" />
+
+            <TextView
+                android:id="@+id/move_y"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Move Y:" />
+
+            <TextView
+                android:id="@+id/up_x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Up X:" />
+
+            <TextView
+                android:id="@+id/up_y"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Up Y:" />
+
+            <TextView
+                android:id="@+id/velocity_x"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Velocity X:" />
+
+            <TextView
+                android:id="@+id/velocity_y"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Velocity Y:" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/gesture_area"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#EEEEFF"
+        >
+        <TextView
+            android:id="@+id/gesture_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gesture detecting area"
+            android:textSize="18sp"
+            android:layout_gravity="center" />
+    </FrameLayout>
+</LinearLayout>
